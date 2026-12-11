@@ -1,0 +1,189 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     'tvos-arm64_x86_64-simulator/NativeScriptWebSockets.framework/NativeScriptWebSockets'
+relocations:
+  - { offset: 0x33, size: 0x8, addend: 0x0, symName: _NativeScriptWebSocketsVersionString, symObjAddr: 0x0, symBinAddr: 0x76A0, symSize: 0x0 }
+  - { offset: 0x67, size: 0x8, addend: 0x0, symName: _NativeScriptWebSocketsVersionNumber, symObjAddr: 0x48, symBinAddr: 0x76E8, symSize: 0x0 }
+  - { offset: 0xA3, size: 0x8, addend: 0x0, symName: '-[NSData(RCTSRWebSocket) stringBySHA1ThenBase64Encoding]', symObjAddr: 0x0, symBinAddr: 0xCD0, symSize: 0x4B }
+  - { offset: 0x11F, size: 0x8, addend: 0x0, symName: _RCTSRWebSocketErrorDomain, symObjAddr: 0xAA20, symBinAddr: 0xA000, symSize: 0x0 }
+  - { offset: 0x134, size: 0x8, addend: 0x0, symName: _RCTSRHTTPResponseErrorKey, symObjAddr: 0xAA28, symBinAddr: 0xA008, symSize: 0x0 }
+  - { offset: 0x1F3, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket safeHandleEvent:stream:]', symObjAddr: 0x4A36, symBinAddr: 0x5706, symSize: 0x332 }
+  - { offset: 0x476, size: 0x8, addend: 0x0, symName: _networkThread, symObjAddr: 0x2A8E0, symBinAddr: 0xC7A8, symSize: 0x0 }
+  - { offset: 0x6E9, size: 0x8, addend: 0x0, symName: _networkRunLoop, symObjAddr: 0x2A8E8, symBinAddr: 0xC7B0, symSize: 0x0 }
+  - { offset: 0x6F2, size: 0x8, addend: 0x0, symName: '+[NSRunLoop(RCTSRWebSocket) RCTSR_networkRunLoop]', symObjAddr: 0x5A53, symBinAddr: 0x6723, symSize: 0x22 }
+  - { offset: 0x71D, size: 0x8, addend: 0x0, symName: _RCTSR_networkRunLoop.onceToken, symObjAddr: 0x2A8F0, symBinAddr: 0xC7B8, symSize: 0x0 }
+  - { offset: 0x781, size: 0x8, addend: 0x0, symName: _CRLFCRLFBytes, symObjAddr: 0xAE30, symBinAddr: 0x76F0, symSize: 0x0 }
+  - { offset: 0x796, size: 0x8, addend: 0x0, symName: _validate_dispatch_data_partial_string, symObjAddr: 0x3E1C, symBinAddr: 0x4AEC, symSize: 0xDB }
+  - { offset: 0x17CE, size: 0x8, addend: 0x0, symName: '-[NSData(RCTSRWebSocket) stringBySHA1ThenBase64Encoding]', symObjAddr: 0x0, symBinAddr: 0xCD0, symSize: 0x4B }
+  - { offset: 0x182C, size: 0x8, addend: 0x0, symName: _newSHA1String, symObjAddr: 0x4B, symBinAddr: 0xD1B, symSize: 0xAA }
+  - { offset: 0x18EA, size: 0x8, addend: 0x0, symName: _newSHA1String.cold.1, symObjAddr: 0x5DAC, symBinAddr: 0x6C2C, symSize: 0x23 }
+  - { offset: 0x1901, size: 0x8, addend: 0x0, symName: '-[NSString(RCTSRWebSocket) stringBySHA1ThenBase64Encoding]', symObjAddr: 0xF5, symBinAddr: 0xDC5, symSize: 0x4B }
+  - { offset: 0x195F, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket initWithURLRequest:protocols:]', symObjAddr: 0x140, symBinAddr: 0xE10, symSize: 0xF4 }
+  - { offset: 0x1A42, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket initWithURLRequest:]', symObjAddr: 0x234, symBinAddr: 0xF04, symSize: 0x14 }
+  - { offset: 0x1AA4, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket initWithURL:]', symObjAddr: 0x248, symBinAddr: 0xF18, symSize: 0x14 }
+  - { offset: 0x1B06, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket initWithURL:protocols:]', symObjAddr: 0x25C, symBinAddr: 0xF2C, symSize: 0x1E6 }
+  - { offset: 0x1CF5, size: 0x8, addend: 0x0, symName: '+[RCTSRWebSocket RCTSR_publicKeySHA256ForCertificateData:]', symObjAddr: 0x442, symBinAddr: 0x1112, symSize: 0x43 }
+  - { offset: 0x1DB0, size: 0x8, addend: 0x0, symName: _RCTSRPublicKeySHA256, symObjAddr: 0x485, symBinAddr: 0x1155, symSize: 0x23E }
+  - { offset: 0x20BD, size: 0x8, addend: 0x0, symName: _RCTSRReadDERHeader, symObjAddr: 0x5D27, symBinAddr: 0x69F7, symSize: 0x85 }
+  - { offset: 0x21A9, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _RCTSR_commonInit]', symObjAddr: 0x6C3, symBinAddr: 0x1393, symSize: 0x2BB }
+  - { offset: 0x23BB, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket assertOnWorkQueue]', symObjAddr: 0x97E, symBinAddr: 0x164E, symSize: 0x20 }
+  - { offset: 0x241D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _RCTSR_commonInit].cold.1', symObjAddr: 0x5DCF, symBinAddr: 0x6C4F, symSize: 0x23 }
+  - { offset: 0x2434, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket assertOnWorkQueue]', symObjAddr: 0x97E, symBinAddr: 0x164E, symSize: 0x20 }
+  - { offset: 0x247D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket dealloc]', symObjAddr: 0x99E, symBinAddr: 0x166E, symSize: 0x96 }
+  - { offset: 0x2499, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket assertOnWorkQueue].cold.1', symObjAddr: 0x5DF2, symBinAddr: 0x6C72, symSize: 0x23 }
+  - { offset: 0x24B0, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket dealloc]', symObjAddr: 0x99E, symBinAddr: 0x166E, symSize: 0x96 }
+  - { offset: 0x255A, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket setReadyState:]', symObjAddr: 0xA34, symBinAddr: 0x1704, symSize: 0x51 }
+  - { offset: 0x25BC, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket open]', symObjAddr: 0xA85, symBinAddr: 0x1755, symSize: 0x3D }
+  - { offset: 0x25C6, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket setReadyState:].cold.1', symObjAddr: 0x5E15, symBinAddr: 0x6C95, symSize: 0x23 }
+  - { offset: 0x25DD, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket open]', symObjAddr: 0xA85, symBinAddr: 0x1755, symSize: 0x3D }
+  - { offset: 0x261C, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _performDelegateBlock:]', symObjAddr: 0xAC2, symBinAddr: 0x1792, symSize: 0x54 }
+  - { offset: 0x2626, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket open].cold.1', symObjAddr: 0x5E38, symBinAddr: 0x6CB8, symSize: 0x23 }
+  - { offset: 0x263D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _performDelegateBlock:]', symObjAddr: 0xAC2, symBinAddr: 0x1792, symSize: 0x54 }
+  - { offset: 0x26C5, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket setDelegateDispatchQueue:]', symObjAddr: 0xB16, symBinAddr: 0x17E6, symSize: 0x11 }
+  - { offset: 0x26EC, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _performDelegateBlock:].cold.1', symObjAddr: 0x5E5B, symBinAddr: 0x6CDB, symSize: 0x23 }
+  - { offset: 0x2703, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket setDelegateDispatchQueue:]', symObjAddr: 0xB16, symBinAddr: 0x17E6, symSize: 0x11 }
+  - { offset: 0x2744, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _checkHandshake:]', symObjAddr: 0xB27, symBinAddr: 0x17F7, symSize: 0xB0 }
+  - { offset: 0x2843, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _HTTPHeadersDidFinish]', symObjAddr: 0xBD7, symBinAddr: 0x18A7, symSize: 0x3E0 }
+  - { offset: 0x2A4D, size: 0x8, addend: 0x0, symName: '___39-[RCTSRWebSocket _HTTPHeadersDidFinish]_block_invoke', symObjAddr: 0xFB7, symBinAddr: 0x1C87, symSize: 0xA3 }
+  - { offset: 0x2AD1, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x105A, symBinAddr: 0x1D2A, symSize: 0xF }
+  - { offset: 0x2B00, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x1069, symBinAddr: 0x1D39, symSize: 0xF }
+  - { offset: 0x2B28, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _readHTTPHeader]', symObjAddr: 0x1078, symBinAddr: 0x1D48, symSize: 0x6E }
+  - { offset: 0x2BAC, size: 0x8, addend: 0x0, symName: '___33-[RCTSRWebSocket _readHTTPHeader]_block_invoke', symObjAddr: 0x10E6, symBinAddr: 0x1DB6, symSize: 0xD0 }
+  - { offset: 0x2CDE, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket didConnect]', symObjAddr: 0x11B6, symBinAddr: 0x1E86, symSize: 0x3B9 }
+  - { offset: 0x2FE2, size: 0x8, addend: 0x0, symName: '___28-[RCTSRWebSocket didConnect]_block_invoke', symObjAddr: 0x156F, symBinAddr: 0x223F, symSize: 0xE }
+  - { offset: 0x306B, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket didConnect].cold.1', symObjAddr: 0x5E7E, symBinAddr: 0x6CFE, symSize: 0x23 }
+  - { offset: 0x3082, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket didConnect].cold.2', symObjAddr: 0x5EA1, symBinAddr: 0x6D21, symSize: 0x23 }
+  - { offset: 0x3099, size: 0x8, addend: 0x0, symName: '___28-[RCTSRWebSocket didConnect]_block_invoke', symObjAddr: 0x156F, symBinAddr: 0x223F, symSize: 0xE }
+  - { offset: 0x3118, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _initializeStreams]', symObjAddr: 0x157D, symBinAddr: 0x224D, symSize: 0x1F1 }
+  - { offset: 0x333F, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _connect]', symObjAddr: 0x176E, symBinAddr: 0x243E, symSize: 0x9A }
+  - { offset: 0x33CD, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket scheduleInRunLoop:forMode:]', symObjAddr: 0x1808, symBinAddr: 0x24D8, symSize: 0xF0 }
+  - { offset: 0x34C6, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket unscheduleFromRunLoop:forMode:]', symObjAddr: 0x18F8, symBinAddr: 0x25C8, symSize: 0xF0 }
+  - { offset: 0x35BF, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket close]', symObjAddr: 0x19E8, symBinAddr: 0x26B8, symSize: 0x19 }
+  - { offset: 0x360D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket closeWithCode:reason:]', symObjAddr: 0x1A01, symBinAddr: 0x26D1, symSize: 0xA5 }
+  - { offset: 0x36B6, size: 0x8, addend: 0x0, symName: '___39-[RCTSRWebSocket closeWithCode:reason:]_block_invoke', symObjAddr: 0x1AA6, symBinAddr: 0x2776, symSize: 0x231 }
+  - { offset: 0x36C0, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket closeWithCode:reason:].cold.1', symObjAddr: 0x5EC4, symBinAddr: 0x6D44, symSize: 0x23 }
+  - { offset: 0x3707, size: 0x8, addend: 0x0, symName: '___39-[RCTSRWebSocket closeWithCode:reason:]_block_invoke', symObjAddr: 0x1AA6, symBinAddr: 0x2776, symSize: 0x231 }
+  - { offset: 0x3954, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x1CD7, symBinAddr: 0x29A7, symSize: 0x25 }
+  - { offset: 0x395E, size: 0x8, addend: 0x0, symName: '___39-[RCTSRWebSocket closeWithCode:reason:]_block_invoke.cold.1', symObjAddr: 0x5EE7, symBinAddr: 0x6D67, symSize: 0x23 }
+  - { offset: 0x3975, size: 0x8, addend: 0x0, symName: '___39-[RCTSRWebSocket closeWithCode:reason:]_block_invoke.cold.2', symObjAddr: 0x5F0A, symBinAddr: 0x6D8A, symSize: 0x23 }
+  - { offset: 0x398C, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x1CD7, symBinAddr: 0x29A7, symSize: 0x25 }
+  - { offset: 0x39C8, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x1CFC, symBinAddr: 0x29CC, symSize: 0x25 }
+  - { offset: 0x39FB, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _closeWithProtocolError:]', symObjAddr: 0x1D21, symBinAddr: 0x29F1, symSize: 0x92 }
+  - { offset: 0x3A95, size: 0x8, addend: 0x0, symName: '___42-[RCTSRWebSocket _closeWithProtocolError:]_block_invoke', symObjAddr: 0x1DB3, symBinAddr: 0x2A83, symSize: 0x6B }
+  - { offset: 0x3B0B, size: 0x8, addend: 0x0, symName: '___42-[RCTSRWebSocket _closeWithProtocolError:]_block_invoke_2', symObjAddr: 0x1E1E, symBinAddr: 0x2AEE, symSize: 0x16 }
+  - { offset: 0x3B55, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _failWithError:]', symObjAddr: 0x1E34, symBinAddr: 0x2B04, symSize: 0x8D }
+  - { offset: 0x3BEB, size: 0x8, addend: 0x0, symName: '___33-[RCTSRWebSocket _failWithError:]_block_invoke', symObjAddr: 0x1EC1, symBinAddr: 0x2B91, symSize: 0xD7 }
+  - { offset: 0x3C9A, size: 0x8, addend: 0x0, symName: '___33-[RCTSRWebSocket _failWithError:]_block_invoke_2', symObjAddr: 0x1F98, symBinAddr: 0x2C68, symSize: 0xA7 }
+  - { offset: 0x3D2E, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _writeData:]', symObjAddr: 0x203F, symBinAddr: 0x2D0F, symSize: 0x6B }
+  - { offset: 0x3DC3, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket send:]', symObjAddr: 0x20AA, symBinAddr: 0x2D7A, symSize: 0xBC }
+  - { offset: 0x3E7D, size: 0x8, addend: 0x0, symName: '___23-[RCTSRWebSocket send:]_block_invoke', symObjAddr: 0x2166, symBinAddr: 0x2E36, symSize: 0xC5 }
+  - { offset: 0x3F0D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket sendPing:]', symObjAddr: 0x222B, symBinAddr: 0x2EFB, symSize: 0xD6 }
+  - { offset: 0x3F17, size: 0x8, addend: 0x0, symName: '___23-[RCTSRWebSocket send:]_block_invoke.cold.1', symObjAddr: 0x5F2D, symBinAddr: 0x6DAD, symSize: 0x23 }
+  - { offset: 0x3F2E, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket sendPing:]', symObjAddr: 0x222B, symBinAddr: 0x2EFB, symSize: 0xD6 }
+  - { offset: 0x3FFA, size: 0x8, addend: 0x0, symName: '___27-[RCTSRWebSocket sendPing:]_block_invoke', symObjAddr: 0x2301, symBinAddr: 0x2FD1, symSize: 0x22 }
+  - { offset: 0x405A, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket handlePing:]', symObjAddr: 0x2323, symBinAddr: 0x2FF3, symSize: 0x92 }
+  - { offset: 0x40F4, size: 0x8, addend: 0x0, symName: '___29-[RCTSRWebSocket handlePing:]_block_invoke', symObjAddr: 0x23B5, symBinAddr: 0x3085, symSize: 0x70 }
+  - { offset: 0x4173, size: 0x8, addend: 0x0, symName: '___29-[RCTSRWebSocket handlePing:]_block_invoke_2', symObjAddr: 0x2425, symBinAddr: 0x30F5, symSize: 0x22 }
+  - { offset: 0x41D3, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket handlePong:]', symObjAddr: 0x2447, symBinAddr: 0x3117, symSize: 0x92 }
+  - { offset: 0x426D, size: 0x8, addend: 0x0, symName: '___29-[RCTSRWebSocket handlePong:]_block_invoke', symObjAddr: 0x24D9, symBinAddr: 0x31A9, symSize: 0xA7 }
+  - { offset: 0x4301, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _handleMessage:]', symObjAddr: 0x2580, symBinAddr: 0x3250, symSize: 0x92 }
+  - { offset: 0x439B, size: 0x8, addend: 0x0, symName: '___33-[RCTSRWebSocket _handleMessage:]_block_invoke', symObjAddr: 0x2612, symBinAddr: 0x32E2, symSize: 0x55 }
+  - { offset: 0x4425, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket handleCloseWithData:]', symObjAddr: 0x2667, symBinAddr: 0x3337, symSize: 0x258 }
+  - { offset: 0x45FA, size: 0x8, addend: 0x0, symName: '___38-[RCTSRWebSocket handleCloseWithData:]_block_invoke', symObjAddr: 0x28BF, symBinAddr: 0x358F, symSize: 0x16 }
+  - { offset: 0x4644, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _disconnect]', symObjAddr: 0x28D5, symBinAddr: 0x35A5, symSize: 0x35 }
+  - { offset: 0x4693, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _handleFrameWithData:opCode:]', symObjAddr: 0x290A, symBinAddr: 0x35DA, symSize: 0x222 }
+  - { offset: 0x4826, size: 0x8, addend: 0x0, symName: '___46-[RCTSRWebSocket _handleFrameWithData:opCode:]_block_invoke', symObjAddr: 0x2B2C, symBinAddr: 0x37FC, symSize: 0x16 }
+  - { offset: 0x4870, size: 0x8, addend: 0x0, symName: '___46-[RCTSRWebSocket _handleFrameWithData:opCode:]_block_invoke_2', symObjAddr: 0x2B42, symBinAddr: 0x3812, symSize: 0x16 }
+  - { offset: 0x48BA, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _handleFrameHeader:curData:]', symObjAddr: 0x2B58, symBinAddr: 0x3828, symSize: 0x19C }
+  - { offset: 0x49A9, size: 0x8, addend: 0x0, symName: '___45-[RCTSRWebSocket _handleFrameHeader:curData:]_block_invoke', symObjAddr: 0x2CF4, symBinAddr: 0x39C4, symSize: 0x97 }
+  - { offset: 0x49B3, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _handleFrameHeader:curData:].cold.1', symObjAddr: 0x5F50, symBinAddr: 0x6DD0, symSize: 0x23 }
+  - { offset: 0x49CA, size: 0x8, addend: 0x0, symName: '___45-[RCTSRWebSocket _handleFrameHeader:curData:]_block_invoke', symObjAddr: 0x2CF4, symBinAddr: 0x39C4, symSize: 0x97 }
+  - { offset: 0x4A94, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _readFrameContinue]', symObjAddr: 0x2D8B, symBinAddr: 0x3A5B, symSize: 0x3B }
+  - { offset: 0x4AE3, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke', symObjAddr: 0x2DC6, symBinAddr: 0x3A96, symSize: 0x251 }
+  - { offset: 0x4AED, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _readFrameContinue].cold.1', symObjAddr: 0x5F73, symBinAddr: 0x6DF3, symSize: 0x23 }
+  - { offset: 0x4B04, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke', symObjAddr: 0x2DC6, symBinAddr: 0x3A96, symSize: 0x251 }
+  - { offset: 0x4CD8, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke_2', symObjAddr: 0x3017, symBinAddr: 0x3CE7, symSize: 0x12C }
+  - { offset: 0x4E89, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r, symObjAddr: 0x3143, symBinAddr: 0x3E13, symSize: 0x17 }
+  - { offset: 0x4E93, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke_2.cold.3', symObjAddr: 0x5FDC, symBinAddr: 0x6E5C, symSize: 0x23 }
+  - { offset: 0x4EAA, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke_2.cold.2', symObjAddr: 0x5FB9, symBinAddr: 0x6E39, symSize: 0x23 }
+  - { offset: 0x4EC1, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke_2.cold.1', symObjAddr: 0x5F96, symBinAddr: 0x6E16, symSize: 0x23 }
+  - { offset: 0x4ED8, size: 0x8, addend: 0x0, symName: '___36-[RCTSRWebSocket _readFrameContinue]_block_invoke_2.cold.4', symObjAddr: 0x5FFF, symBinAddr: 0x6E7F, symSize: 0x23 }
+  - { offset: 0x4EEF, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r, symObjAddr: 0x3143, symBinAddr: 0x3E13, symSize: 0x17 }
+  - { offset: 0x4F15, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32r, symObjAddr: 0x315A, symBinAddr: 0x3E2A, symSize: 0x13 }
+  - { offset: 0x4F32, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _readFrameNew]', symObjAddr: 0x316D, symBinAddr: 0x3E3D, symSize: 0x4B }
+  - { offset: 0x4F77, size: 0x8, addend: 0x0, symName: '___31-[RCTSRWebSocket _readFrameNew]_block_invoke', symObjAddr: 0x31B8, symBinAddr: 0x3E88, symSize: 0x6B }
+  - { offset: 0x4FD2, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _pumpWriting]', symObjAddr: 0x3223, symBinAddr: 0x3EF3, symSize: 0x2C2 }
+  - { offset: 0x5192, size: 0x8, addend: 0x0, symName: '___30-[RCTSRWebSocket _pumpWriting]_block_invoke', symObjAddr: 0x34E5, symBinAddr: 0x41B5, symSize: 0xB7 }
+  - { offset: 0x521B, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _addConsumerWithScanner:callback:]', symObjAddr: 0x359C, symBinAddr: 0x426C, symSize: 0x7D }
+  - { offset: 0x52E9, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _addConsumerWithDataLength:callback:readToCurrentFrame:unmaskBytes:]', symObjAddr: 0x3619, symBinAddr: 0x42E9, symSize: 0xBD }
+  - { offset: 0x53CE, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _addConsumerWithScanner:callback:dataLength:]', symObjAddr: 0x36D6, symBinAddr: 0x43A6, symSize: 0xCE }
+  - { offset: 0x53D8, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _addConsumerWithDataLength:callback:readToCurrentFrame:unmaskBytes:].cold.1', symObjAddr: 0x6022, symBinAddr: 0x6EA2, symSize: 0x23 }
+  - { offset: 0x53EF, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _addConsumerWithScanner:callback:dataLength:]', symObjAddr: 0x36D6, symBinAddr: 0x43A6, symSize: 0xCE }
+  - { offset: 0x54ED, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _readUntilHeaderCompleteWithCallback:]', symObjAddr: 0x37A4, symBinAddr: 0x4474, symSize: 0x21 }
+  - { offset: 0x554B, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _readUntilBytes:length:callback:]', symObjAddr: 0x37C5, symBinAddr: 0x4495, symSize: 0x8E }
+  - { offset: 0x560B, size: 0x8, addend: 0x0, symName: '___50-[RCTSRWebSocket _readUntilBytes:length:callback:]_block_invoke', symObjAddr: 0x3853, symBinAddr: 0x4523, symSize: 0x9D }
+  - { offset: 0x570E, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _innerPumpScanner]', symObjAddr: 0x38F0, symBinAddr: 0x45C0, symSize: 0x52C }
+  - { offset: 0x5B72, size: 0x8, addend: 0x0, symName: _validate_dispatch_data_partial_string, symObjAddr: 0x3E1C, symBinAddr: 0x4AEC, symSize: 0xDB }
+  - { offset: 0x5B7C, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _innerPumpScanner].cold.1', symObjAddr: 0x6045, symBinAddr: 0x6EC5, symSize: 0x23 }
+  - { offset: 0x5B93, size: 0x8, addend: 0x0, symName: '___35-[RCTSRWebSocket _innerPumpScanner]_block_invoke', symObjAddr: 0x3EF7, symBinAddr: 0x4BC7, symSize: 0x16 }
+  - { offset: 0x5BDD, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _pumpScanner]', symObjAddr: 0x3F0D, symBinAddr: 0x4BDD, symSize: 0x57 }
+  - { offset: 0x5C2C, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _sendFrameWithOpcode:data:]', symObjAddr: 0x3F64, symBinAddr: 0x4C34, symSize: 0x1F1 }
+  - { offset: 0x5E87, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket stream:handleEvent:]', symObjAddr: 0x4155, symBinAddr: 0x4E25, symSize: 0xD4 }
+  - { offset: 0x5E91, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _sendFrameWithOpcode:data:].cold.1', symObjAddr: 0x6068, symBinAddr: 0x6EE8, symSize: 0x23 }
+  - { offset: 0x5EA8, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _sendFrameWithOpcode:data:].cold.2', symObjAddr: 0x608B, symBinAddr: 0x6F0B, symSize: 0x23 }
+  - { offset: 0x5EBF, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket stream:handleEvent:]', symObjAddr: 0x4155, symBinAddr: 0x4E25, symSize: 0xD4 }
+  - { offset: 0x5F7C, size: 0x8, addend: 0x0, symName: '___37-[RCTSRWebSocket stream:handleEvent:]_block_invoke', symObjAddr: 0x4229, symBinAddr: 0x4EF9, symSize: 0x40 }
+  - { offset: 0x6012, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40w, symObjAddr: 0x4269, symBinAddr: 0x4F39, symSize: 0x2E }
+  - { offset: 0x6043, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w, symObjAddr: 0x4297, symBinAddr: 0x4F67, symSize: 0x22 }
+  - { offset: 0x606B, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _serverTrustFailureReason:]', symObjAddr: 0x42B9, symBinAddr: 0x4F89, symSize: 0x56B }
+  - { offset: 0x64ED, size: 0x8, addend: 0x0, symName: _RCTSRCertificateChain, symObjAddr: 0x4824, symBinAddr: 0x54F4, symSize: 0x37 }
+  - { offset: 0x6605, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _ensureServerTrusted:]', symObjAddr: 0x485B, symBinAddr: 0x552B, symSize: 0x1DB }
+  - { offset: 0x670E, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket safeHandleEvent:stream:].cold.1', symObjAddr: 0x60AE, symBinAddr: 0x6F2E, symSize: 0x23 }
+  - { offset: 0x6725, size: 0x8, addend: 0x0, symName: '___41-[RCTSRWebSocket safeHandleEvent:stream:]_block_invoke', symObjAddr: 0x4D68, symBinAddr: 0x5A38, symSize: 0xB4 }
+  - { offset: 0x679D, size: 0x8, addend: 0x0, symName: '___41-[RCTSRWebSocket safeHandleEvent:stream:]_block_invoke_2', symObjAddr: 0x4E1C, symBinAddr: 0x5AEC, symSize: 0xB2 }
+  - { offset: 0x682D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _scheduleCleanup]', symObjAddr: 0x4ECE, symBinAddr: 0x5B9E, symSize: 0xA6 }
+  - { offset: 0x68B9, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket _cleanupSelfReference:]', symObjAddr: 0x4F74, symBinAddr: 0x5C44, symSize: 0x24D }
+  - { offset: 0x6A13, size: 0x8, addend: 0x0, symName: '___40-[RCTSRWebSocket _cleanupSelfReference:]_block_invoke', symObjAddr: 0x51C1, symBinAddr: 0x5E91, symSize: 0x21 }
+  - { offset: 0x6A5D, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket delegate]', symObjAddr: 0x51E2, symBinAddr: 0x5EB2, symSize: 0x19 }
+  - { offset: 0x6A91, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket setDelegate:]', symObjAddr: 0x51FB, symBinAddr: 0x5ECB, symSize: 0x14 }
+  - { offset: 0x6ACE, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket readyState]', symObjAddr: 0x520F, symBinAddr: 0x5EDF, symSize: 0xC }
+  - { offset: 0x6B00, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket url]', symObjAddr: 0x521B, symBinAddr: 0x5EEB, symSize: 0xD }
+  - { offset: 0x6B32, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket protocol]', symObjAddr: 0x5228, symBinAddr: 0x5EF8, symSize: 0xD }
+  - { offset: 0x6B64, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket delegateOperationQueue]', symObjAddr: 0x5235, symBinAddr: 0x5F05, symSize: 0xA }
+  - { offset: 0x6B97, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket setDelegateOperationQueue:]', symObjAddr: 0x523F, symBinAddr: 0x5F0F, symSize: 0x11 }
+  - { offset: 0x6BD6, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket delegateDispatchQueue]', symObjAddr: 0x5250, symBinAddr: 0x5F20, symSize: 0xA }
+  - { offset: 0x6C09, size: 0x8, addend: 0x0, symName: '-[RCTSRWebSocket .cxx_destruct]', symObjAddr: 0x525A, symBinAddr: 0x5F2A, symSize: 0x102 }
+  - { offset: 0x6C3A, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer setupWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:]', symObjAddr: 0x535C, symBinAddr: 0x602C, symSize: 0xC3 }
+  - { offset: 0x6D3A, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer consumer]', symObjAddr: 0x541F, symBinAddr: 0x60EF, symSize: 0xA }
+  - { offset: 0x6D44, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer setupWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:].cold.1', symObjAddr: 0x60D1, symBinAddr: 0x6F51, symSize: 0x23 }
+  - { offset: 0x6D5B, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer consumer]', symObjAddr: 0x541F, symBinAddr: 0x60EF, symSize: 0xA }
+  - { offset: 0x6D8D, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer handler]', symObjAddr: 0x5429, symBinAddr: 0x60F9, symSize: 0xA }
+  - { offset: 0x6DBF, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer bytesNeeded]', symObjAddr: 0x5433, symBinAddr: 0x6103, symSize: 0xA }
+  - { offset: 0x6DF1, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer setBytesNeeded:]', symObjAddr: 0x543D, symBinAddr: 0x610D, symSize: 0xA }
+  - { offset: 0x6E2A, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer readToCurrentFrame]', symObjAddr: 0x5447, symBinAddr: 0x6117, symSize: 0x9 }
+  - { offset: 0x6E5C, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer unmaskBytes]', symObjAddr: 0x5450, symBinAddr: 0x6120, symSize: 0x9 }
+  - { offset: 0x6E8E, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumer .cxx_destruct]', symObjAddr: 0x5459, symBinAddr: 0x6129, symSize: 0x28 }
+  - { offset: 0x6EBF, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumerPool initWithBufferCapacity:]', symObjAddr: 0x5481, symBinAddr: 0x6151, symSize: 0x74 }
+  - { offset: 0x6F21, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumerPool init]', symObjAddr: 0x54F5, symBinAddr: 0x61C5, symSize: 0x17 }
+  - { offset: 0x6F6E, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumerPool consumerWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:]', symObjAddr: 0x550C, symBinAddr: 0x61DC, symSize: 0xE3 }
+  - { offset: 0x70A2, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumerPool returnConsumer:]', symObjAddr: 0x55EF, symBinAddr: 0x62BF, symSize: 0x4E }
+  - { offset: 0x711E, size: 0x8, addend: 0x0, symName: '-[RCTSRIOConsumerPool .cxx_destruct]', symObjAddr: 0x563D, symBinAddr: 0x630D, symSize: 0x10 }
+  - { offset: 0x714F, size: 0x8, addend: 0x0, symName: '-[NSURLRequest(CertificateAdditions) RCTSR_SSLValidationMode]', symObjAddr: 0x564D, symBinAddr: 0x631D, symSize: 0x55 }
+  - { offset: 0x71AC, size: 0x8, addend: 0x0, symName: '-[NSURLRequest(CertificateAdditions) RCTSR_SSLPinnedPublicKeyHashes]', symObjAddr: 0x56A2, symBinAddr: 0x6372, symSize: 0x23 }
+  - { offset: 0x71F4, size: 0x8, addend: 0x0, symName: '-[NSURLRequest(CertificateAdditions) RCTSR_SSLTrustedRootCertificates]', symObjAddr: 0x56C5, symBinAddr: 0x6395, symSize: 0x23 }
+  - { offset: 0x723C, size: 0x8, addend: 0x0, symName: '-[NSMutableURLRequest(CertificateAdditions) setRCTSR_SSLValidationMode:]', symObjAddr: 0x56E8, symBinAddr: 0x63B8, symSize: 0x63 }
+  - { offset: 0x72AB, size: 0x8, addend: 0x0, symName: '-[NSMutableURLRequest(CertificateAdditions) setRCTSR_SSLPinnedPublicKeyHashes:]', symObjAddr: 0x574B, symBinAddr: 0x641B, symSize: 0x57 }
+  - { offset: 0x7322, size: 0x8, addend: 0x0, symName: '-[NSMutableURLRequest(CertificateAdditions) setRCTSR_SSLTrustedRootCertificates:]', symObjAddr: 0x57A2, symBinAddr: 0x6472, symSize: 0x57 }
+  - { offset: 0x7399, size: 0x8, addend: 0x0, symName: '-[NSURL(RCTSRWebSocket) RCTSR_origin]', symObjAddr: 0x57F9, symBinAddr: 0x64C9, symSize: 0x1B9 }
+  - { offset: 0x7505, size: 0x8, addend: 0x0, symName: '-[NSURL(RCTSRWebSocket) RCTSR_hostForHeader]', symObjAddr: 0x59B2, symBinAddr: 0x6682, symSize: 0xA1 }
+  - { offset: 0x75C5, size: 0x8, addend: 0x0, symName: '+[NSRunLoop(RCTSRWebSocket) RCTSR_networkRunLoop].cold.1', symObjAddr: 0x60F4, symBinAddr: 0x6F74, symSize: 0x18 }
+  - { offset: 0x75F2, size: 0x8, addend: 0x0, symName: '___49+[NSRunLoop(RCTSRWebSocket) RCTSR_networkRunLoop]_block_invoke', symObjAddr: 0x5A75, symBinAddr: 0x6745, symSize: 0x88 }
+  - { offset: 0x7650, size: 0x8, addend: 0x0, symName: '-[_RCTSRRunLoopThread init]', symObjAddr: 0x5AFD, symBinAddr: 0x67CD, symSize: 0x63 }
+  - { offset: 0x76C3, size: 0x8, addend: 0x0, symName: '-[_RCTSRRunLoopThread main]', symObjAddr: 0x5B60, symBinAddr: 0x6830, symSize: 0x15A }
+  - { offset: 0x77BE, size: 0x8, addend: 0x0, symName: '-[_RCTSRRunLoopThread step]', symObjAddr: 0x5CBA, symBinAddr: 0x698A, symSize: 0x6 }
+  - { offset: 0x77DE, size: 0x8, addend: 0x0, symName: '-[_RCTSRRunLoopThread step]', symObjAddr: 0x5CBA, symBinAddr: 0x698A, symSize: 0x6 }
+  - { offset: 0x780B, size: 0x8, addend: 0x0, symName: '-[_RCTSRRunLoopThread runLoop]', symObjAddr: 0x5CC0, symBinAddr: 0x6990, symSize: 0x36 }
+  - { offset: 0x7875, size: 0x8, addend: 0x0, symName: '-[_RCTSRRunLoopThread .cxx_destruct]', symObjAddr: 0x5CF6, symBinAddr: 0x69C6, symSize: 0x31 }
+  - { offset: 0x8A13, size: 0x8, addend: 0x0, symName: __RCTAssertFormat, symObjAddr: 0x0, symBinAddr: 0x6A7C, symSize: 0x1AD }
+  - { offset: 0x8A21, size: 0x8, addend: 0x0, symName: __RCTAssertFormat, symObjAddr: 0x0, symBinAddr: 0x6A7C, symSize: 0x1AD }
+...
